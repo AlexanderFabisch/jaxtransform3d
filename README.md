@@ -10,7 +10,13 @@ vectorized.
 
 ## Commands
 
-Installation:
+Installation from PYPI:
+
+```bash
+pip install jaxtransform3d
+```
+
+Installation from a local copy in editable mode:
 
 ```bash
 pip install -e .
